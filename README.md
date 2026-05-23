@@ -188,3 +188,5 @@ python app.py
 
 ## 🪪 License
 MIT — free to use, modify, and deploy.
+# ML-MINI-PROJECT
+MINI PROJECT
